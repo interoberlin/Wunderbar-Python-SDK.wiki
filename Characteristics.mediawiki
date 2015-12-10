@@ -1,4 +1,24 @@
-=== ...of a LIGHT module after successfull onboarding procedure ===
+=== ...of a TEMP module after reset ===
+After I used Relayr's Wunderbar App to reset the module (back to onboarding mode?):
+<pre>
+handle = 0x0002, char properties = 0x02, char value handle = 0x0003, uuid = 00002a00-0000-1000-8000-00805f9b34fb
+handle = 0x0004, char properties = 0x02, char value handle = 0x0005, uuid = 00002a01-0000-1000-8000-00805f9b34fb
+handle = 0x0006, char properties = 0x02, char value handle = 0x0007, uuid = 00002a04-0000-1000-8000-00805f9b34fb
+handle = 0x0009, char properties = 0x20, char value handle = 0x000a, uuid = 00002a05-0000-1000-8000-00805f9b34fb
+handle = 0x000d, char properties = 0x02, char value handle = 0x000e, uuid = 00002010-0000-1000-8000-00805f9b34fb
+handle = 0x0010, char properties = 0x0a, char value handle = 0x0011, uuid = 00002011-0000-1000-8000-00805f9b34fb
+handle = 0x0013, char properties = 0x0a, char value handle = 0x0014, uuid = 00002012-0000-1000-8000-00805f9b34fb
+handle = 0x0016, char properties = 0x08, char value handle = 0x0017, uuid = 00002013-0000-1000-8000-00805f9b34fb
+handle = 0x0019, char properties = 0x0a, char value handle = 0x001a, uuid = 00002014-0000-1000-8000-00805f9b34fb
+handle = 0x001c, char properties = 0x0a, char value handle = 0x001d, uuid = 00002015-0000-1000-8000-00805f9b34fb
+handle = 0x001f, char properties = 0x32, char value handle = 0x0020, uuid = 00002016-0000-1000-8000-00805f9b34fb
+handle = 0x0024, char properties = 0x02, char value handle = 0x0025, uuid = 00002a29-0000-1000-8000-00805f9b34fb
+handle = 0x0026, char properties = 0x02, char value handle = 0x0027, uuid = 00002a27-0000-1000-8000-00805f9b34fb
+handle = 0x0028, char properties = 0x02, char value handle = 0x0029, uuid = 00002a26-0000-1000-8000-00805f9b34fb
+handle = 0x002b, char properties = 0x12, char value handle = 0x002c, uuid = 00002a19-0000-1000-8000-00805f9b34fb
+</pre>
+
+=== ...of a LIGHT module after successfull onboarding ===
 <pre>
 handle = 0x0002, char properties = 0x02, char value handle = 0x0003, uuid = 00002a00-0000-1000-8000-00805f9b34fb
 handle = 0x0004, char properties = 0x02, char value handle = 0x0005, uuid = 00002a01-0000-1000-8000-00805f9b34fb
